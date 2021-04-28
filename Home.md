@@ -6,7 +6,7 @@ Welcome to the ko_ug_draft wiki!
 # Kontain User Guide
 
 
-## About This Document {#about-this-document}
+## About This Document
 
 This document provides information for developers to install Kontain and experiment with running workloads based on sample program code (available in the Kontain release repository) or using their own applications. 
 
