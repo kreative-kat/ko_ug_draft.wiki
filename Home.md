@@ -950,7 +950,7 @@ Reading symbols from target:/home/paulp/ws/ws2/km/tests/hello_test.km...
 
 [Installing Kontain on Your Own Linux VM](#installing-kontain-on-your-own-linux-vm)
 
-[Runtime Config for Docker](#runtime-config-for-docker)
+[Runtime Config for Docker|https://github.com/kreative-kat/ko_ug_draft/wiki/Home/_edit#runtime-config-for-docker-runtime-config-for-docker](#runtime-config-for-docker)
 
 [Using Docker Runtime](#using-docker-runtime)
 
